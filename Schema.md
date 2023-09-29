@@ -18,7 +18,7 @@
 - has_many :carts
 - has_many :orders
 
-#### **`products**`
+## **`products**`
 | column name     | data type | details                                 |
 |-----------------|-----------|-----------------------------------------|
 | `id`              | bigint    | not null, primary key                   |
