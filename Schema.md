@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## **`users`**
+## **`Users`**
 | column name     | data type | details                                 |
 |-----------------|-----------|-----------------------------------------|
 | `id`              | bigint    | not null, primary key                   |
@@ -18,7 +18,7 @@
 - has_many :carts
 - has_many :orders
 
-## **`products**`
+## **`products`**
 | column name     | data type | details                                 |
 |-----------------|-----------|-----------------------------------------|
 | `id`              | bigint    | not null, primary key                   |
@@ -36,7 +36,7 @@
 - has_many :cart_items
 - has_many :order_items
 
-#### **`categories`**
+## **`categories`**
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | `id`          | bigint    | not null, primary key |
@@ -44,7 +44,7 @@
 
 - has_many :product_categories
 
-#### **`product_categories`**
+## **`product_categories`**
 | column name  | data type | details                          |
 |--------------|-----------|----------------------------------|
 | `id`           | bigint    | not null, primary key            |
@@ -60,7 +60,7 @@
 - belongs_to :product
 - belongs_to :category
 
-#### **`carts`**
+## **`carts`**
 | column name | data type | details                          |
 |-------------|-----------|----------------------------------|
 | `id`          | bigint    | not null, primary key            |
@@ -73,7 +73,7 @@
 - belongs_to :user
 - has_many :cart_items
 
-#### **`cart_items`**
+## **`cart_items`**
 | column name | data type | details                          |
 |-------------|-----------|----------------------------------|
 | `id`          | bigint    | not null, primary key            |
@@ -90,7 +90,7 @@
 - belongs_to :cart
 - belongs_to :product
 
-#### **`orders`**
+## **`orders`**
 | column name | data type | details                          |
 |-------------|-----------|----------------------------------|
 | `id`          | bigint    | not null, primary key            |
@@ -105,7 +105,7 @@
 - belongs_to :buyer
 - has_many :order_items
 
-#### **`order_items`**
+## **`order_items`**
 | column name               | data type | details                          |
 |---------------------------|-----------|----------------------------------|
 | `id`                        | bigint    | not null, primary key            |
