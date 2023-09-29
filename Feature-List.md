@@ -2,7 +2,7 @@
 
 **TEsty**, an Etsy clone, is an e-commerce platform that allows users to list, discover, and purchase unique handmade and vintage products from various sellers worldwide.
 
-1. **Hosting (10/6/20xx)**
+1. **Hosting (10/6/2023)**
 
 2. **New account creation, login, and guest/demo login (10/7 - 10/8, 2 days)**  
    - Users can sign up, sign in, log out.  
