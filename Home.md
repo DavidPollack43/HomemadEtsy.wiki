@@ -1,8 +1,8 @@
-Welcome to the NostagEtsy wiki!
+Welcome to the HomemadEtsy wiki!
 
-# NostagEtsy Design Documents
+# HomemadEtsy Design Documents
 
-NostagEtsy Live
+HomemadEtsy Live
 
 * Feature List
 * Schema
