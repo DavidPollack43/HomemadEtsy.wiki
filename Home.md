@@ -1,8 +1,8 @@
-Welcome to the TEsty wiki!
+Welcome to the NostagEtsy wiki!
 
-# TEsty Design Documents
+# NostagEtsy Design Documents
 
-TEsty Live
+NostagEtsy Live
 
 * Feature List
 * Schema
