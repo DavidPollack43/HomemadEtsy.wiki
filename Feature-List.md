@@ -1,6 +1,6 @@
 # Feature List
 
-**TEsty**, an Etsy clone, is an e-commerce platform that allows users to list, discover, and purchase unique handmade and vintage products from various sellers worldwide.
+**HomemadEtsy**, an Etsy clone, is an e-commerce platform that allows users to list, discover, and purchase unique handmade and vintage products from various sellers worldwide.
 
 1. **Hosting (10/6/2023)**
 
