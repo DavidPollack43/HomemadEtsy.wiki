@@ -27,12 +27,15 @@
 | `description`     | text      |                                         |
 | `price`           | decimal   | not null                                |
 | `stock_quantity`  | integer   |                                         |
+| `category_id`     | bigint    | not null, indexed, foreign key          |
 | `created_at`      | datetime  | not null                                |
 | `updated_at`      | datetime  | not null                                |
 
 - seller_id references users
+- catergory_id references categories
 - index on seller_id
 - belongs_to :seller
+- belongs_to :category
 - has_many :cart_items
 - has_many :order_items
 
@@ -43,22 +46,6 @@
 | `name`        | string    | not null, unique      |
 
 - has_many :product_categories
-
-## **`product_categories`**
-| column name  | data type | details                          |
-|--------------|-----------|----------------------------------|
-| `id`           | bigint    | not null, primary key            |
-| `product_id`   | bigint    | not null, indexed, foreign key   |
-| `category_id`  | bigint    | not null, indexed, foreign key   |
-| `created_at`   | datetime  | not null                         |
-| `updated_at`   | datetime  | not null                         |
-
-- product_id references products
-- category_id references categories
-- index on product_id
-- index on category_id
-- belongs_to :product
-- belongs_to :category
 
 ## **`carts`**
 | column name | data type | details                          |
