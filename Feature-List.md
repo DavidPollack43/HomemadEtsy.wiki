@@ -19,10 +19,20 @@
    - Users can view their cart and make modifications.  
    - Users can proceed to checkout and place an order.
 
+9. **Reviews and Ratings (10/18, 1 day)**  
+   - Buyers can leave reviews and ratings on products they've purchased.  
+   - Product listings display aggregated rating and reviews.
+
 5. **Categories and Product Discovery (10/13 - 10/14, 2 days)**  
    - Products can be categorized under multiple categories.  
    - Users can browse products by category.  
    - Featured products or top sellers can be displayed on the home page.
+
+10. **Production README (10/19, 0.5 days)**
+
+8. **Search and Filters (10/17, 1 day)**  
+   - Users can search for products using text-based search.  
+   - Users can filter products based on categories, price range, etc.
 
 6. **User Profiles and Shop Pages (10/15, 1 day)**  
    - Sellers have a public profile showcasing their products in a shop format.  
@@ -31,13 +41,3 @@
 7. **Order History and Management (10/16, 1 day)**  
    - Buyers can view their order history and details.  
    - Sellers can view orders for their products and update order statuses.
-
-8. **Search and Filters (10/17, 1 day)**  
-   - Users can search for products using text-based search.  
-   - Users can filter products based on categories, price range, etc.
-
-9. **Reviews and Ratings (10/18, 1 day)**  
-   - Buyers can leave reviews and ratings on products they've purchased.  
-   - Product listings display aggregated rating and reviews.
-
-10. **Production README (10/19, 0.5 days)**
