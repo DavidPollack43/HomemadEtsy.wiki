@@ -15,7 +15,7 @@
 - index on email, unique: true
 - index on session_token, unique: true
 - has_many :products
-- has_many :carts
+- has_many :cart_items
 - has_many :orders
 
 ## **`products`**
@@ -47,34 +47,21 @@
 
 - has_many :product_categories
 
-## **`carts`**
-| column name | data type | details                          |
-|-------------|-----------|----------------------------------|
-| `id`          | bigint    | not null, primary key            |
-| `user_id`     | bigint    | not null, indexed, foreign key   |
-| `created_at`  | datetime  | not null                         |
-| `updated_at`  | datetime  | not null                         |
-
-- user_id references users
-- index on user_id, unique: true
-- belongs_to :user
-- has_many :cart_items
-
 ## **`cart_items`**
 | column name | data type | details                          |
 |-------------|-----------|----------------------------------|
 | `id`          | bigint    | not null, primary key            |
-| `cart_id`     | bigint    | not null, indexed, foreign key   |
+| `user_id`     | bigint    | not null, indexed, foreign key   |
 | `product_id`  | bigint    | not null, indexed, foreign key   |
 | `quantity`    | integer   | not null                         |
 | `created_at`  | datetime  | not null                         |
 | `updated_at`  | datetime  | not null                         |
 
-- cart_id references carts
+- user_id references users
 - product_id references products
 - index on cart_id
 - index on product_id
-- belongs_to :cart
+- belongs_to :user
 - belongs_to :product
 
 ## **`orders`**
