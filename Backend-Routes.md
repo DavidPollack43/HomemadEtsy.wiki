@@ -15,6 +15,8 @@
   - Log in.
 - `DELETE /api/session`
   - Log out.
+- `SHOW /api/session`
+  - Get current user from frontend and get csrf token and put in session storage
 
 ### Products
 - `GET /api/products`
